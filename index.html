@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid rgba(255,255,255,0.3);
+            margin: 20px auto;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        h2 {
+            color: #333;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            display: inline-block;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .project-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            border: 2px solid #e9ecef;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-color: #667eea;
+        }
+        
+        .project-title {
+            font-size: 1.3em;
+            color: #495057;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .project-desc {
+            color: #6c757d;
+            font-size: 0.9em;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+        
+        .project-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9em;
+            transition: all 0.3s ease;
+        }
+        
+        .project-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        
+        .skill-tag {
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            border: 1px solid #bbdefb;
+        }
+        
+        footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #6c757d;
+            border-top: 1px solid #e9ecef;
+        }
+        
+        @media (max-width: 768px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-img">👨‍💻</div>
+            <h1>我的个人主页</h1>
+            <p class="subtitle">欢迎来到我的编程作品展示空间</p>
+        </header>
+        
+        <div class="content">
+            <div class="section">
+                <h2>关于我</h2>
+                <p>我是一名热爱编程的开发者，专注于Web开发和技术探索。这里展示了我平时学习和练习时创建的各种项目和作品。</p>
+                
+                <div class="skills">
+                    <span class="skill-tag">HTML/CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Node.js</span>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>我的项目</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-title">随机点人</div>
+                        <div class="project-desc">一个功能完整的在线点名工具，支持基本点名和分组点名。</div>
+                        <a href="https://quinn-randomgroup.netlify.app/" class="project-link">查看项目</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-title">待办事项管理器</div>
+                        <div class="project-desc">用于管理日常任务的Web应用，支持增删改查功能。</div>
+                        <a href="#" class="project-link">查看项目</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-title">天气预报应用</div>
+                        <div class="project-desc">实时获取天气信息并显示的前端应用。</div>
+                        <a href="#" class="project-link">查看项目</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-title">图片画廊</div>
+                        <div class="project-desc">响应式的图片展示画廊，支持多种浏览模式。</div>
+                        <a href="#" class="project-link">查看项目</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-title">音乐播放器</div>
+                        <div class="project-desc">简洁美观的在线音乐播放器，支持播放列表功能。</div>
+                        <a href="#" class="project-link">查看项目</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-title">个人博客系统</div>
+                        <div class="project-desc">基于前端技术构建的简单博客平台。</div>
+                        <a href="#" class="project-link">查看项目</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>联系我</h2>
+                <p>如果您对我的项目感兴趣或有任何建议，欢迎通过以下方式联系我：</p>
+                <p style="margin-top: 10px;">📧 邮箱: your.email@example.com</p>
+                <p>🌐 GitHub: github.com/yourusername</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2024 我的个人主页. 保留所有权利.</p>
+        </footer>
+    </div>
+
+    <script>
+        // 为项目卡片添加点击事件
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (!e.target.classList.contains('project-link')) {
+                    const title = this.querySelector('.project-title').textContent;
+                    alert(`您点击了项目: ${title}\n\n在实际部署时，这里会跳转到对应的项目页面。`);
+                }
+            });
+        });
+
+        // 添加一些动态效果
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.transform = 'scale(0.98)';
+                header.style.transition = 'transform 0.3s ease';
+            } else {
+                header.style.transform = 'scale(1)';
+            }
+        });
+
+        // 为技能标签添加动画
+        document.querySelectorAll('.skill-tag').forEach(tag => {
+            tag.addEventListener('mouseover', function() {
+                this.style.transform = 'scale(1.1)';
+                this.style.transition = 'transform 0.2s ease';
+            });
+            
+            tag.addEventListener('mouseout', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
